@@ -1,16 +1,17 @@
-## Hi there 👋
+# Mahmoud Mohamed Montaser
 
-<!--
-**mahmoud-montaser14/mahmoud-montaser14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer working on Arabic-first RAG and document understanding: retrieval systems that answer from Arabic documents and cite where each answer came from.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- DocuMind
+- Arabic Heritage OCR - Gemma 3 Fine-Tuning
+- Alzheimer's Detection (Graduation Project)
+- Real-Time Emotion Recognition
+- AI-Powered Attendance
+
+## Links
+
+- [LinkedIn](https://www.linkedin.com/in/mahmoud-montaser-32214124b)
+- [Hugging Face](https://huggingface.co/montaser14)
+- [Kaggle](https://www.kaggle.com/code/reddevils14)
