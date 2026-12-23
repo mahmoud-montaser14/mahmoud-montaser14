@@ -1,7 +1,9 @@
 # Mahmoud Mohamed Montaser
 
-AI engineer working on Arabic-first RAG and document understanding: retrieval systems that answer from Arabic documents and cite where each answer came from.
-
+Artificial Intelligence Engineer with freelance experience since 2023 designing, developing, and deploying machine learning, deep learning, computer vision, and generative AI solutions. I build real-time AI applications with a focus on accuracy, scalability, and production readiness, and develop RESTful APIs that integrate AI models into modern web and backend systems.
+My work covers the full AI project lifecycle — research, data preparation, model development and evaluation, API integration, and deployment. Recent project work includes retrieval-augmented generation (RAG) systems with cited answers, medical-image classification, real-time emotion recognition, and facial-recognition attendance systems.
+Core stack: Python, PyTorch, TensorFlow, LangChain, Hugging Face, FastAPI, Docker.
+Open to AI/ML Engineer opportunities.
 ## Projects
 
 - DocuMind
